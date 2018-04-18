@@ -1,1 +1,1 @@
-# ## # Welcome to the cd2018 wiki!
+Welcome to the cd2018 wiki!
